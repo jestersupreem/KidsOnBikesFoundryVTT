@@ -73,7 +73,7 @@ function zipRelease() {
   .pipe(gulp.dest('.'));
 }
 
-exports.build = gulp.series(
+exports.release = gulp.series(
   compileScss,
   zipRelease
 );
