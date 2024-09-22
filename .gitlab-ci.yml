@@ -39,7 +39,7 @@ release:
     # Use the PAT for authentication
     - git config --global credential.helper store
     - echo "https://oauth2:${GITLAB_PAT}@gitlab.com" > ~/.git-credentials
-    - git remote set-url origin https://oauth2:${GITLAB_PAT}@gitlab.com:wintermyst/kidsonbrooms.git
+    - git remote set-url origin https://oauth2:${GITLAB_PAT}@gitlab.com/wintermyst/kidsonbrooms.git
     - git fetch --unshallow    # Ensure we fetch all history for the branch (not a shallow clone)
     - git checkout master      # Switch to the master branch
     - git branch --set-upstream-to=origin/master master  # Set the upstream to the master branch
