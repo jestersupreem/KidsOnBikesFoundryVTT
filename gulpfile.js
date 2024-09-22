@@ -22,7 +22,7 @@ function compileScss() {
   };
   return gulp.src(SYSTEM_SCSS)
     .pipe(
-      sass(options)
+      sass.compile(options)
         .on('error', handleError)
     )
     .pipe(prefix({
