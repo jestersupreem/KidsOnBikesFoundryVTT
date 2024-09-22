@@ -51,6 +51,9 @@ exports.default = gulp.series(
 exports.build = gulp.series(
   compileScss
 );
+exports.compile = gulp.series(
+  compileScss
+);
 exports.css = css;
 
 /* ----------------------------------------- */
