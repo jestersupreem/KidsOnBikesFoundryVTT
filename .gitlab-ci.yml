@@ -62,7 +62,7 @@ release:
             "assets": {
               "links": [
                 {
-                  "name": "Download kids-on-brooms.zip",
+                  "name": "Download kidsonbrooms.zip",
                   "url": "https://gitlab.com/YOUR_NAMESPACE/YOUR_PROJECT/-/jobs/$CI_JOB_ID/artifacts/download"
                 }
               ]
@@ -92,8 +92,8 @@ release:
           "id": "Your-Package-ID",
           "release": {
             "version": "'$VERSION'",
-            "manifest": "https://gitlab.com/wintermyst/kids-on-brooms/-/raw/master/system.json",
-            "notes": "https://gitlab.com/wintermyst/kids-on-brooms/releases/tag/v'$VERSION'",
+            "manifest": "https://gitlab.com/wintermyst/kids-nbrooms/-/raw/master/system.json",
+            "notes": "https://gitlab.com/wintermyst/kidsonbrooms/releases/tag/v'$VERSION'",
             "compatibility": {
               "minimum": "12.331",
               "verified": "12.331",
@@ -107,5 +107,5 @@ release:
   allow_failure: false
   artifacts:
     paths:
-      - kids-on-brooms.zip
+      - kidsonbrooms.zip
     expire_in: never

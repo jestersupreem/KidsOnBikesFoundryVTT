@@ -72,7 +72,7 @@ function zipRelease() {
     '!./scss/**/*',
     '!./.github/**/*',
   ], { base: '.' })
-  .pipe(zip('kids-on-brooms.zip'))
+  .pipe(zip('kidsonbrooms.zip'))
   .pipe(gulp.dest('.'));
 }
 
