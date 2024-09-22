@@ -101,8 +101,6 @@ release:
             }
           }
         }'
-  only:
-    - master
   when: manual
   allow_failure: false
   artifacts:
