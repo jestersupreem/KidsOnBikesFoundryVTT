@@ -1,5 +1,5 @@
 {
-  "id": "kids-on-brooms",
+  "id": "kidsonbrooms",
   "title": "Kids on Brooms System",
   "description": "The Kids on Brooms system for FoundryVTT! - Deprecated",
   "version": "0.0.1",
@@ -18,7 +18,7 @@
     "units": "ft"
   },
   "primaryTokenAttribute": "system.adversityTokens",
-  "url": "https://github.com/josmaier/KidsOnBroomsFoundryVTT",
+  "url": "https://gitlab.com/wintermyst/kidsonbrooms",
   "manifest": "https://github.com/josmaier/KidsOnBroomsFoundryVTT/blob/1c09eda6c50756a87ffcbdf27c31b732c3420d7c/system.json",
   "download": "https://github.com/josmaier/KidsOnBroomsFoundryVTT/releases/download/0.0.1/kids-on-brooms.zip"
 }
