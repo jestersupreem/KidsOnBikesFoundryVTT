@@ -56,7 +56,7 @@ release:
               "links": [
                 {
                   "name": "Download kidsonbrooms.zip",
-                  "url": "https://gitlab.com/YOUR_NAMESPACE/YOUR_PROJECT/-/jobs/$CI_JOB_ID/artifacts/download"
+                  "url": "https://gitlab.com/wintermyst/kidsonbrooms/-/jobs/$CI_JOB_ID/artifacts/download"
                 }
               ]
             }
