@@ -39,6 +39,7 @@ release:
     - | 
       if [ -z "$VERSION" ]; then echo "Error: VERSION variable is required." && exit 1; fi
 
+    - npm install
     # Run Gulp release task (includes zipping)
     - gulp release
 
