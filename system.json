@@ -1,0 +1,24 @@
+{
+  "id": "kidsonbrooms",
+  "title": "Kids on Brooms System",
+  "description": "The Kids on Brooms system for FoundryVTT! - Deprecated",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": 12,
+    "verified": 12
+  },
+  "authors": [{
+    "name": "Josiah Bradbury, Joscha Maier"
+  }],
+  "esmodules": ["module/kidsonbrooms.mjs"],
+  "styles": ["css/kidsonbrooms.css"],
+  "socket": true,
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "system.adversityTokens",
+  "url": "https://gitlab.com/wintermyst/kidsonbrooms",
+  "manifest": "https://github.com/josmaier/KidsOnBroomsFoundryVTT/blob/1c09eda6c50756a87ffcbdf27c31b732c3420d7c/system.json",
+  "download": "https://github.com/josmaier/KidsOnBroomsFoundryVTT/releases/download/0.0.1/kids-on-brooms.zip"
+}
