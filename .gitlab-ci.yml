@@ -92,7 +92,7 @@ release:
             \"manifest\": \"https://gitlab.com/wintermyst/kidsonbrooms/-/raw/master/system.json\",
             \"notes\": \"https://gitlab.com/${CI_PROJECT_NAMESPACE}/${CI_PROJECT_NAME}/-/releases/v$VERSION\",
             \"compatibility\": {
-              \"minimum\": \"12.331\",
+              \"minimum\": \"12\",
               \"verified\": \"12.331\",
               \"maximum\": \"\"
             }
