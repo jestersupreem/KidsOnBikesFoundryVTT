@@ -19,6 +19,6 @@
   },
   "primaryTokenAttribute": "system.adversityTokens",
   "url": "https://gitlab.com/wintermyst/kidsonbrooms",
-  "manifest": "https://gitlab.com/wintermyst/kidsonbrooms/-/blob/4fca58bf3350d46c5caabb14fd6135431dc98830/system.json",
+  "manifest": "https://gitlab.com/wintermyst/kidsonbrooms/-/blob/master/system.json",
   "download": "https://gitlab.com/wintermyst/kidsonbrooms/-/blob/0b8bfb53bcba395f3a16dda17126539cf18235ae/kidsonbrooms.zip"
 }
