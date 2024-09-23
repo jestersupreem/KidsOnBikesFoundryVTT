@@ -58,7 +58,7 @@ release:
     - git config --global user.email "ci@gitlab.com"
     - git add system.json
     - git commit -m "Update system.json with release URL"
-    - git push "https://oauth2:${GITLAB_PAT}@gitlab.com/${CI_PROJECT_NAMESPACE}/${CI_PROJECT_NAME}.git" HEAD:master
+    - git push "https://$CI_COMMITTER_USER_AND_TOKEN@gitlab.com/${CI_PROJECT_NAMESPACE}/${CI_PROJECT_NAME}.git" HEAD:master
 
     # Publish the release to the Foundry API
     - |
