@@ -39,8 +39,6 @@ release:
     # Install Gulp globally
     - npm install --global gulp-cli
     - gulp --version  # Verify Gulp is installed
-  # Verify release-cli installation
-    - release-cli --version
     - git fetch --all
     - git switch master
     - git branch --set-upstream-to=origin/master master
