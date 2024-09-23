@@ -89,7 +89,7 @@ release:
           \"id\": \"Your-Package-ID\",
           \"release\": {
             \"version\": \"$VERSION\",
-            \"manifest\": \"https://gitlab.com/wintermyst/kidsonbrooms/-/raw/master/system.json",
+            \"manifest\": \"https://gitlab.com/wintermyst/kidsonbrooms/-/raw/master/system.json\",
             \"notes\": \"https://gitlab.com/${CI_PROJECT_NAMESPACE}/${CI_PROJECT_NAME}/-/releases/v$VERSION\",
             \"compatibility\": {
               \"minimum\": \"12.331\",
