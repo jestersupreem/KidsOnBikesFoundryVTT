@@ -15,12 +15,15 @@
   "license": "MIT",
   "private": true,
   "dependencies": {
+    "form-data": "^4.0.0",
     "gulp": "^5",
     "gulp-autoprefixer": "^8",
+    "gulp-replace": "^1.1.4",
     "gulp-sass": "^5",
     "gulp-sourcemaps": "^2.6.5",
     "gulp-zip": "^5.0.1",
-    "kids-on-brooms": "file:"
+    "kids-on-brooms": "file:",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "sass": "^1.79.1"
