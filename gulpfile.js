@@ -32,7 +32,6 @@ exports.compile = gulp.series(
   packageCompendiums,
 );
 
-exports.css = css;
 
 exports.release = gulp.series(
   exports.build,
