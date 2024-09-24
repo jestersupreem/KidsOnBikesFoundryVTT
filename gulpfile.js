@@ -4,7 +4,7 @@ const sourcemaps = require('gulp-sourcemaps');
 const sass = require('gulp-sass')(require('sass'));
 const zip = require('gulp-zip');
 const fs = require('fs');
-const fetch = require('node-fetch');
+const fetch = import('node-fetch');
 const replace = require('gulp-replace');
 const FormData = require('form-data');
 
