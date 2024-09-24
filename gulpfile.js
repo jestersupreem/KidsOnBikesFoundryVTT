@@ -66,7 +66,6 @@ function compileScss() {
     }))
     .pipe(gulp.dest("./css"))
 }
-const css = gulp.series(compileScss);
 
 /* ----------------------------------------- */
 /*  Watch Updates
