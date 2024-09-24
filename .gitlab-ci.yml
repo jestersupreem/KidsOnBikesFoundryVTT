@@ -56,8 +56,6 @@ release:
   script:
     - npm install
     - gulp release
-  only:
-    - tags
 
 # Create GitLab release
 create-release:
