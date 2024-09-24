@@ -264,10 +264,10 @@ function publishToFoundry(done) {
   const notes = `https://gitlab.com/${process.env.CI_PROJECT_NAMESPACE}/${process.env.CI_PROJECT_NAME}/-/tags/${process.env.CI_COMMIT_TAG}`;
 
   const dryRun = process.env.dry_run === 'true';
-  const authToken = process.env.auth_token;
+  const authToken = process.env.FOUNDRY_API_KEY;
 
   if (!authToken) {
-    console.error('Foundry VTT API authentication token (auth_token) is not defined.');
+    console.error('Foundry VTT API authentication token (FOUNDRY_API_KEY) is not defined.');
     process.exit(1);
   }
 

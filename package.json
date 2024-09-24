@@ -20,6 +20,7 @@
     "gulp-sass": "^5",
     "gulp-sourcemaps": "^2.6.5",
     "gulp-zip": "^5.0.1",
+    "kids-on-brooms": "file:"
   },
   "devDependencies": {
     "sass": "^1.79.1"
