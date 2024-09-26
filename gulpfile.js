@@ -4,7 +4,7 @@ const sourcemaps = require('gulp-sourcemaps');
 const sass = require('gulp-sass')(require('sass'));
 const zip = require('gulp-zip');
 const fs = require('fs');
-const fetch = import('node-fetch');
+const fetch = require('node-fetch');
 const replace = require('gulp-replace');
 const FormData = require('form-data');
 
@@ -260,6 +260,7 @@ async function uploadToPackageRegistry(done) {
 /* ----------------------------------------- */
 
 function publishToFoundry(done) {
+  const fetch = (import('node-fetch')).default;
   const moduleManifestPath = 'system.json';
   const moduleManifest = JSON.parse(fs.readFileSync(moduleManifestPath));
 
