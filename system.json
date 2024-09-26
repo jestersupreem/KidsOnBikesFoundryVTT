@@ -5,7 +5,7 @@
   "version": "1.1.3",
   "compatibility": {
     "minimum": 12,
-    "verified": 12
+    "verified": 12.331
   },
   "authors": [{
     "name": "Joscha Maier"
