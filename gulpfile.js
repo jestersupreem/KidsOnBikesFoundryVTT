@@ -260,7 +260,6 @@ async function uploadToPackageRegistry(done) {
 /* ----------------------------------------- */
 
 function publishToFoundry(done) {
-  const fetch = (import('node-fetch')).default;
   const moduleManifestPath = 'system.json';
   const moduleManifest = JSON.parse(fs.readFileSync(moduleManifestPath));
 
