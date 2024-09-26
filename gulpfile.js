@@ -281,7 +281,7 @@ async function publishToFoundry(done) {
 
   // Construct the payload
   const payload = {
-    id: id,
+    id: "kidsonbrooms",
     release: {
       version: version,
       manifest: manifest,
