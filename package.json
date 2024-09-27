@@ -1,6 +1,6 @@
 {
   "name": "kidsonbrooms",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "CSS compiler for the Kids On Brooms system",
   "scripts": {
     "build": "gulp build",
