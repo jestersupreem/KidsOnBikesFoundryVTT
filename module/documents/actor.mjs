@@ -7,7 +7,7 @@ export class KidsOnBroomsActor extends Actor {
   /**
    * Override getRollData() that's supplied to rolls.
    */
-  getRollData() {
+  getRollDataPC() {
     let data = { ...this.system };
   
     // Wand bonuses
@@ -16,6 +16,12 @@ export class KidsOnBroomsActor extends Actor {
       core: this._getWandBonus(this.system.wand.core)
     };
   
+    return data;
+  }
+
+  getRollDataNPC() {
+    let data = { ...this.system};
+
     return data;
   }
   
