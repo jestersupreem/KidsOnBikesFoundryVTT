@@ -2,7 +2,11 @@
   "id": "kidsonbrooms",
   "title": "Kids on Brooms System",
   "description": "The Kids on Brooms system for FoundryVTT!",
+<<<<<<< HEAD
   "version": "1.1.6",
+=======
+  "version": "1.1.5",
+>>>>>>> master
   "compatibility": {
     "minimum": 12,
     "verified": 12.331

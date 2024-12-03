@@ -79,6 +79,6 @@ create-release:
           url: "${MANIFEST_RELEASE_URL}"
           filepath: "/${MANIFEST}"
         - name: "$ZIPFILE"
-          url: "${ZIPFILE_PERMALINK_URL}"
+          url: "${ZIPFILE_RELEASE_URL}"
           filepath: "/${ZIPFILE}"
 
