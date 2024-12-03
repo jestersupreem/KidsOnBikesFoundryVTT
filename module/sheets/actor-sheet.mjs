@@ -20,6 +20,8 @@ export class KidsOnBroomsActorSheet extends ActorSheet {
   {
     console.log("template", this.actor)
     return `systems/kidsonbrooms/templates/actor/actor-${this.actor.type}-sheet.html`;
+
+
   }
 
   /* -------------------------------------------- */

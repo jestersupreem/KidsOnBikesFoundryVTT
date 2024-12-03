@@ -42,6 +42,7 @@ Hooks.once('init', async function() {
     decimals: 2
   };
 
+
   // Define custom Document classes
   CONFIG.Actor.documentClass = KidsOnBroomsActor;
 
@@ -104,12 +105,10 @@ Hooks.once('init', async function() {
     }
   });
   
-
-  
-  
-
   // Preload Handlebars templates.
   return preloadHandlebarsTemplates();
+
+  
 });
 
 /***
